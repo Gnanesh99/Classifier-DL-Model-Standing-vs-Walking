@@ -1,0 +1,38 @@
+# Label noise removed by eye BEFORE any training. Format: <class> <filename prefix>
+# Rule: drop frames where the person is bending/crouching/getting up, or mostly out of frame.
+# Upright but ambiguous frames are kept: those are genuinely hard examples, not label errors.
+standing S1_ADL12
+standing S2_ADL01
+standing S2_ADL05
+standing S2_Fall07
+standing S2_Fall13_00
+standing S2_Fall18
+standing S2_Fall23
+standing S2_Fall24
+standing S2_Fall25
+standing S3_ADL03
+standing S3_ADL09
+standing S3_ADL12
+standing S3_Fall11
+standing S3_Fall12
+standing S4_ADL14_01
+standing S4_ADL14_02
+standing S4_ADL14_03
+standing S4_ADL20_00
+standing S4_ADL20_01
+walking S1_ADL05
+walking S2_ADL03_01
+walking S2_ADL03_02
+walking S3_ADL19_03
+walking S3_ADL19_04
+walking S4_ADL19_01
+walking S4_Fall03
+walking S4_Fall07_01
+walking S4_Fall16
+standing S2_ADL20_02
+standing S2_Fall13_01000
+standing S3_ADL04_02
+standing S4_ADL14_04
+standing S4_ADL19_03
+standing S4_ADL20_02
+walking S4_ADL17_02

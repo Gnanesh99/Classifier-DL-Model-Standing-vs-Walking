@@ -1,0 +1,11 @@
+Per held-out person accuracy: {"S1": 0.615, "S2": 0.536, "S3": 0.732, "S4": 0.696}
+Mean 0.645 +/- 0.076
+
+              precision    recall  f1-score   support
+
+    standing      0.598     0.705     0.647        95
+     walking      0.705     0.598     0.647       112
+
+    accuracy                          0.647       207
+   macro avg      0.652     0.652     0.647       207
+weighted avg      0.656     0.647     0.647       207

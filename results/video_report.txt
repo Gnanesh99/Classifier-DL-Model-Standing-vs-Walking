@@ -1,0 +1,10 @@
+Person S3 (never seen in training): 21 clips, 584 scored frames, 6 frames with no tracked person
+
+              precision    recall  f1-score   support
+
+    standing      0.984     0.841     0.907       447
+     walking      0.649     0.956     0.773       137
+
+    accuracy                          0.868       584
+   macro avg      0.816     0.899     0.840       584
+weighted avg      0.906     0.868     0.876       584

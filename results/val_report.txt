@@ -1,0 +1,21 @@
+Validation person: S3
+              precision    recall  f1-score   support
+
+    standing      0.875     0.750     0.808        28
+     walking      0.781     0.893     0.833        28
+
+    accuracy                          0.821        56
+   macro avg      0.828     0.821     0.821        56
+weighted avg      0.828     0.821     0.821        56
+
+Mistakes:
+S3_ADL04_03200.jpg actual=standing predicted=walking p=0.76
+S3_ADL04_08700.jpg actual=standing predicted=walking p=0.81
+S3_Fall02_01700.jpg actual=standing predicted=walking p=0.52
+S3_Fall03_01200.jpg actual=standing predicted=walking p=0.55
+S3_Fall05_02600.jpg actual=standing predicted=walking p=0.77
+S3_Fall14_06000.jpg actual=standing predicted=walking p=0.56
+S3_Fall14_06200.jpg actual=standing predicted=walking p=0.57
+S3_Fall02_01000.jpg actual=walking predicted=standing p=0.52
+S3_Fall20_00400.jpg actual=walking predicted=standing p=0.79
+S3_Fall20_00600.jpg actual=walking predicted=standing p=0.58
